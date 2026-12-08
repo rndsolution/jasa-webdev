@@ -86,11 +86,11 @@ function injectSchema(data, slug) {
     "@type": "Article",
     "headline": data.title || '',
     "description": data.excerpt || '',
-    "image": data.thumbnail || 'https://rndsolution.id/assets/og-image.jpg',
+    "image": data.thumbnail || 'https://nexoraconsultingco.site/assets/og-image.jpg',
     "datePublished": data.date || '',
     "author": { "@type": "Organization", "name": "RND Solution" },
     "publisher": { "@type": "Organization", "name": "RND Solution" },
-    "mainEntityOfPage": `https://rndsolution.id/artikel.html?slug=${slug}`
+    "mainEntityOfPage": `https://nexoraconsultingco.site/artikel.html?slug=${slug}`
   };
   const script = document.createElement('script');
   script.type = 'application/ld+json';
@@ -143,8 +143,8 @@ async function renderDetail() {
   const descEl = document.getElementById('metaDescription');
   if (descEl) descEl.setAttribute('content', seoDesc);
 
-  const pageUrl = `https://rndsolution.id/artikel.html?slug=${slug}`;
-  const img = data.thumbnail || 'https://rndsolution.id/assets/og-image.jpg';
+  const pageUrl = `https://nexoraconsultingco.site/artikel.html?slug=${slug}`;
+  const img = data.thumbnail || 'https://nexoraconsultingco.site/assets/og-image.jpg';
   const fullTitle = `${data.title || 'Artikel'} — RND Solution`;
 
   let canonicalEl = document.getElementById('canonicalLink');

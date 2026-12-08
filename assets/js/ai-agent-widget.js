@@ -1,9 +1,9 @@
 (function () {
-  const API_BASE = 'https://rndsolution.id/agent';
+  const API_BASE = 'https://nexoraconsultingco.site/agent';
   let history = [];
   let isOpen = false;
 
-  // ---- Token warna diambil persis dari tailwind.config situs rndsolution.id ----
+  // ---- Token warna diambil persis dari tailwind.config situs nexoraconsultingco.site ----
   const C = {
     bg: '#0B0F19',
     surface: '#131826',
